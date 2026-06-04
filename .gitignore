@@ -1,0 +1,25 @@
+# Build
+build-mac/
+build/
+DerivedData/
+*.app
+*.dSYM
+
+# Generated assets
+tmp_raw_v3/
+character-gen/
+*.py
+*.rb
+
+# IDE
+*.xcodeproj/xcuserdata/
+.idea/
+
+# OS
+.DS_Store
+*.swp
+*~
+
+# Docs/Design (optional, can include if needed)
+docs/
+design/
